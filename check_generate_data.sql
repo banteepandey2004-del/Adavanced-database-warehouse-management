@@ -1,0 +1,13 @@
+use warehouse_management;
+select * from Users;
+select * from Warehouses;
+select * from Zones;
+select *  from Shelves;
+select * from Categories;
+select * from Products;
+select * from Purchase_orders;
+select * from Purchase_Order_Items;
+select * from Stock;
+select * from Equipments;
+select * from Technicians;
+select * from Maintaince_Requests;

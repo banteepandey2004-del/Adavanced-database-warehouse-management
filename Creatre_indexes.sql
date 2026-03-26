@@ -1,0 +1,9 @@
+CREATE INDEX idx_products_supplier_id ON Products(supplier_id);
+CREATE INDEX idx_products_category_id ON Products(category_id);
+CREATE INDEX idx_po_supplier_id ON Purchase_Orders(supplier_id);
+CREATE INDEX idx_po_warehouse_id ON Purchase_Orders(warehouse_id);
+CREATE INDEX idx_stock_product_id ON Stock(product_id);
+CREATE INDEX idx_stock_shelf_id ON Stock(shelf_id);
+CREATE INDEX idx_mr_equipment_id ON Maintenance_Requests(equipment_id);
+CREATE INDEX idx_mr_status ON Maintenance_Requests(request_status);
+CREATE INDEX idx_equipment_next_service_due ON Equipment(next_service_due);

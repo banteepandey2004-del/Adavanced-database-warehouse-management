@@ -1,0 +1,2 @@
+create database warehouse_management;
+use warehouse_management;
